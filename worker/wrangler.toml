@@ -1,0 +1,13 @@
+name = "claudewatch"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Create the KV namespace once, then paste its id below:
+#   npx wrangler kv namespace create USAGE
+[[kv_namespaces]]
+binding = "USAGE"
+id = "a7359933dcee4c5f9ae1ed596d038c64"
+
+# SHARED_TOKEN is a secret, not stored here. Set it with:
+#   npx wrangler secret put SHARED_TOKEN
+# (use the same long random string you put in ../config.json)
